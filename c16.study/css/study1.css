@@ -1,0 +1,28 @@
+*{margin:0;padding:0;}
+h1,h2,h3,h4,h5,h6{
+    font-weight: inherit;
+    font-size: inherit;
+}
+address{
+    font-style: inherit;
+}
+ul,ol{list-style: inherit;}
+a{color:inherit;text-decoration: inherit;}
+
+
+html{
+    font-size: 20px;
+    font-family: 'Pretendard',"Noto Sans KR",sans-serif;
+}
+.title{
+    font-family: '풀무원';
+}
+main{
+    width:1200px;
+    margin:0 auto;}
+
+.banner{
+    height:600px;
+    background:url(../img/1.png) no-repeat 50% 50% / cover;
+    margin-bottom: 50px;
+}
